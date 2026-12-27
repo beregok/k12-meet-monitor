@@ -4,8 +4,8 @@
     <updatecheck
       status='ok'
       codebase='https://raw.githubusercontent.com/beregok/k12-meet-monitor/refs/heads/main/k12-meet-monitor.crx'
-      version='2.0.3'
+      version='3.0.0'
       prodversionmin='110.0.0.0'
-      hash_sha256='ad215594f6be59c0c01c81640793b0adba0a97610ee0066e38de40ced3f68633' />
+      hash_sha256='1e990a00bc2ad4427577dc61a448a611ad6cd211485d51fb2e96d6d7aa7f7c04' />
   </app>
 </gupdate>
